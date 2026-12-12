@@ -1,4 +1,4 @@
-Sakura RSS  v0.1.0    はじめに
+Sakura RSS  v0.1.1    はじめに
 
 1. ZIPを「すべて展開」して SakuraRss.exe をダブルクリックします。
 2. デモの「さくら工業」は架空の銘柄です。デモにはExcelも口座も不要です。

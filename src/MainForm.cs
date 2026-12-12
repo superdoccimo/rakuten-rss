@@ -14,6 +14,7 @@ namespace SakuraRss
         readonly Button connect, demo, pause, inspect, help;
         readonly float scale;
         readonly Font buttonFont, symbolFont;
+        readonly Icon appIcon;
         QuoteBook book;
         Feed feed;
         bool simulation, paused, closing, nativeTape;
@@ -22,7 +23,9 @@ namespace SakuraRss
 
         public MainForm()
         {
-            Text = "Sakura RSS   •   旧マーケットスピード用  /  v0.1.0";
+            Text = "Sakura RSS   •   旧マーケットスピード用  /  v0.1.1";
+            appIcon = new Icon(typeof(MainForm), "SakuraRss.ico");
+            Icon = appIcon;
             AutoScaleMode = AutoScaleMode.None;
             StartPosition = FormStartPosition.CenterScreen;
             BackColor = Night;
@@ -223,6 +226,8 @@ namespace SakuraRss
                 StopFeed();
                 buttonFont.Dispose();
                 symbolFont.Dispose();
+                Icon = null;
+                appIcon.Dispose();
             }
             base.Dispose(disposing);
         }

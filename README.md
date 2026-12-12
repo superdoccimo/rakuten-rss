@@ -2,9 +2,9 @@
 
 初代マーケットスピードの楽天RSSを、Excelなしで読むための無料のWindowsアプリです。現在値、最良気配、出来高、歩み4件、接続中に作った1分足を1画面で確認できます。個人投資家が自分で仕組みを調べ、直し、ほかの道具にも組み込めるようにソースを公開しています。
 
-**[Windows版をダウンロード（ZIP）](https://github.com/superdoccimo/rakuten-rss/releases/download/v0.1.0/SakuraRSS-v0.1.0-Windows.zip)**　・　[仕組みとサンプルコード](docs/how-it-works.md)　・　[リリースと照合用ハッシュ](https://github.com/superdoccimo/rakuten-rss/releases/tag/v0.1.0)
+**[Windows版をダウンロード（ZIP）](https://github.com/superdoccimo/rakuten-rss/releases/download/v0.1.1/SakuraRSS-v0.1.1-Windows.zip)**　・　[仕組みとサンプルコード](docs/how-it-works.md)　・　[リリースと照合用ハッシュ](https://github.com/superdoccimo/rakuten-rss/releases/tag/v0.1.1)
 
-> **v0.1.0 技術プレビュー**　Windows上で模擬DDEサーバーとの通信を検証済みです。この版と楽天の実配信との接続は未検証です。対象は初代の楽天RSSです。マーケットスピード II RSSには対応していません。
+> **v0.1.1 技術プレビュー**　Windows上で模擬DDEサーバーとの通信を検証済みです。この版と楽天の実配信との接続は未検証です。対象は初代の楽天RSSです。マーケットスピード II RSSには対応していません。
 
 ![Sakura RSS の起動画面。デモで架空の銘柄の1分足と歩み値を表示](docs/demo.png)
 

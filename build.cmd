@@ -8,10 +8,11 @@ if not exist "%CSC%" (
 )
 if not exist bin mkdir bin
 set "FLAGS=/nologo /langversion:5 /codepage:65001 /optimize+ /warnaserror+ /r:System.Windows.Forms.dll /r:System.IO.Compression.dll /r:System.Xml.dll /r:System.Drawing.dll"
+set "APPEARANCE=/win32icon:assets\SakuraRss.ico /resource:assets\SakuraRss.ico,SakuraRss.SakuraRss.ico"
 set "APP=src\DdeClient.cs src\Feed.cs src\Quotes.cs src\MainForm.cs src\Board.cs src\Workbook.cs src\Version.cs"
-"%CSC%" %FLAGS% /target:winexe /win32manifest:app.manifest /out:bin\SakuraRss.exe %APP%
+"%CSC%" %FLAGS% /target:winexe %APPEARANCE% /win32manifest:app.manifest /out:bin\SakuraRss.exe %APP%
 if errorlevel 1 exit /b 1
-"%CSC%" %FLAGS% /target:exe /r:System.Web.Extensions.dll /out:bin\SakuraRssCli.exe src\DdeClient.cs src\Quotes.cs src\Cli.cs src\Version.cs
+"%CSC%" %FLAGS% /target:exe /win32icon:assets\SakuraRss.ico /r:System.Web.Extensions.dll /out:bin\SakuraRssCli.exe src\DdeClient.cs src\Quotes.cs src\Cli.cs src\Version.cs
 if errorlevel 1 exit /b 1
 "%CSC%" %FLAGS% /target:library /out:bin\SakuraRss.Core.dll src\DdeClient.cs src\Feed.cs src\Quotes.cs src\Workbook.cs src\Version.cs
 if errorlevel 1 exit /b 1
@@ -26,7 +27,7 @@ if errorlevel 1 exit /b 1
 if errorlevel 1 exit /b 1
 "%CSC%" %FLAGS% /platform:x86 /out:bin\tests\Dde32.exe src\DdeClient.cs tests\DdeTest.cs
 if errorlevel 1 exit /b 1
-"%CSC%" %FLAGS% /main:SakuraRss.BoardTest /win32manifest:app.manifest /out:bin\tests\BoardTest.exe %APP% tests\BoardTest.cs
+"%CSC%" %FLAGS% /main:SakuraRss.BoardTest %APPEARANCE% /win32manifest:app.manifest /out:bin\tests\BoardTest.exe %APP% tests\BoardTest.cs
 if errorlevel 1 exit /b 1
 bin\tests\QuotesTest.exe || exit /b 1
 bin\tests\WorkbookTest.exe || exit /b 1
